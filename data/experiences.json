@@ -1,0 +1,86 @@
+{
+  "experiences": [
+    {
+      "id": "exp1",
+      "property": "The Grand Palace Hotel",
+      "propertyType": "hotel",
+      "isFlagship": true,
+      "role": "Hospitality Manager",
+      "location": "Mumbai, India",
+      "duration": "2019-2022",
+      "projects": [
+        {
+          "id": "p1",
+          "title": "Luxury Suite Revamp",
+          "overview": "Redesigned luxury suites to boost guest satisfaction.",
+          "launchDate": "2020-05-01",
+          "tools": ["AutoCAD", "Excel"],
+          "metrics": {
+            "occupancyIncrease": "15%",
+            "guestSatisfaction": "92%"
+          },
+          "initiatives": ["VIP loyalty program", "Personalized butler service"],
+          "guestFeedback": [
+            {
+              "name": "Rahul Sharma",
+              "comment": "Amazing experience, loved the new suites!"
+            }
+          ],
+          "modules": {
+            "checkIn": "Automated kiosks",
+            "dining": "Fusion restaurant revamp"
+          },
+          "team": ["Designer", "Operations Lead", "Chef"]
+        }
+      ]
+    },
+    {
+      "id": "exp2",
+      "propertyName": "Sunrise Beach Resort",
+      "propertyType": "resort",
+      "role": "Operations Lead",
+      "location": "Goa, India",
+      "year": 2021,
+      "projects": [
+        {
+          "id": "p2",
+          "title": "Eco-Friendly Beach Huts",
+          "description": "Built sustainable bamboo huts near the shoreline."
+        }
+      ]
+    },
+    {
+      "id": "exp3",
+      "property": "Skyline Business Hotel",
+      "propertyType": "hotel",
+      "isFlagship": false,
+      "role": "Front Office Supervisor",
+      "location": "Delhi, India",
+      "duration": "2017-2019",
+      "projects": [
+        {
+          "id": "p3",
+          "title": "Smart Check-in System",
+          "overview": "Introduced self-service kiosks and mobile check-in.",
+          "launchDate": "2018-03-15",
+          "tools": ["Tableau", "POS Integration"],
+          "metrics": {
+            "queueReduction": "40%",
+            "guestAdoption": "75%"
+          },
+          "initiatives": ["Digital receipts", "Loyalty integration"],
+          "guestFeedback": [
+            {
+              "name": "Emily Chen",
+              "comment": "Super smooth check-in, loved it!"
+            }
+          ],
+          "modules": {
+            "lobby": "Digital screens for live updates"
+          },
+          "team": ["IT Lead", "Reception Staff"]
+        }
+      ]
+    }
+  ]
+}
